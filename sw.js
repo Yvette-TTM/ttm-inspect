@@ -1,6 +1,6 @@
 // 大統海運 上船檢查 App：離線快取（GitHub Pages 版）
 // 有網路時先抓最新版（最多等 4 秒），抓不到就用手機裡的快取，所以離線也能開啟
-const CACHE = 'ttm-inspect-202612181557';
+const CACHE = 'ttm-inspect-202612181617';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
